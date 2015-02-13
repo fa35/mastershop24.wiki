@@ -1,8 +1,8 @@
-Ende kommende Woche:
-Wie ist der aktuelle Stand?
-Wer arbeitet gerade woran?
-Wass muss noch getan werden?
-==> Fahrplan
+Ende kommende Woche (20.02.):
+* Wie ist der aktuelle Stand?
+* Wer arbeitet gerade woran?
+* Wass muss noch getan werden?
+* ==> Fahrplan
 
 
 ## Warenkorb (Session Variable)
