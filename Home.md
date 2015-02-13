@@ -2,6 +2,7 @@ Ende kommende Woche (20.02.):
 * Wie ist der aktuelle Stand?
 * Wer arbeitet gerade woran?
 * Wass muss noch getan werden?
+* Benutzte Tools?
 * ==> Fahrplan
 
 
