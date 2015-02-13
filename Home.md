@@ -1,4 +1,4 @@
-Warenkorb (Session Variable)
+## Warenkorb (Session Variable)
 ```php
 Warenkorb {
   Array {
@@ -9,3 +9,16 @@ Warenkorb {
 ...
 }
 ```
+
+## Dinge in Warenkorb legen
+### Preisuebersicht
+### korrektes Handling von Mehrwertsteuer
+
+## Elemente ausklappen (javascript)
+
+## Suche
+
+## Navigationsleiste (dynamisch)
+
+## Abschicken Bestellung -> SQL
+
